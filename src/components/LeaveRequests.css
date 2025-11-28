@@ -1,0 +1,150 @@
+.leave-requests {
+    max-width: 1200px;
+}
+
+.requests-section {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.section-title {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 2px solid var(--primary-blue);
+    display: inline-block;
+}
+
+/* ========================================
+   REQUESTS GRID
+   ======================================== */
+.requests-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.request-card {
+    padding: var(--spacing-lg);
+    transition: all var(--transition-fast);
+}
+
+.request-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.request-card.processed {
+    opacity: 0.8;
+}
+
+/* ========================================
+   REQUEST HEADER
+   ======================================== */
+.request-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.request-header .employee-name {
+    font-size: 1.125rem;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.leave-type-badge {
+    padding: 6px 12px;
+    background-color: var(--secondary-blue);
+    color: var(--primary-blue);
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* ========================================
+   REQUEST DETAILS
+   ======================================== */
+.request-details {
+    margin-bottom: var(--spacing-lg);
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-sm);
+    gap: var(--spacing-md);
+}
+
+.detail-label {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.detail-value {
+    font-size: 0.875rem;
+    color: var(--text-primary);
+    text-align: right;
+}
+
+/* ========================================
+   REQUEST ACTIONS
+   ======================================== */
+.request-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.request-actions .btn {
+    flex: 1;
+}
+
+/* ========================================
+   STATUS BADGE
+   ======================================== */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.status-badge.approved {
+    background-color: var(--success-light);
+    color: var(--success);
+}
+
+.status-badge.rejected {
+    background-color: var(--error-light);
+    color: var(--error);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+@media (max-width: 768px) {
+    .requests-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .request-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+
+    .detail-row {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+    }
+
+    .detail-value {
+        text-align: left;
+    }
+}
